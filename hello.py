@@ -28,8 +28,11 @@ def main():
         Today's date: 2026-12-09
     """
     # TODO: print your name, sys.version, and today's date (date.today()).
-    raise NotImplementedError
+
 
 
 if __name__ == "__main__":
     main()
+print("williams")
+print(sys.version)
+print(date.today())
